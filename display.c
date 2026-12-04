@@ -9,4 +9,4 @@ void list_contacts(void) {
     for (int i = 0; i < contact_count; i++) {
         printf("%d. %s %s\n", i + 1, contacts[i].name, contacts[i].phone);
     }
-} 
+}
