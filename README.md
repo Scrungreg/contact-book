@@ -1,1 +1,2 @@
-Team: Hayden (Person B - GreenTech-Tech, wrote display.c)
+Team: Hayden (Person A - Scrungreg, wrote storage.c)
+
